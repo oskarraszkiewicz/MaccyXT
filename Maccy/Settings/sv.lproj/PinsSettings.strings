@@ -1,0 +1,6 @@
+"Title" = "Fästa";
+"Key" = "Tangent";
+"Alias" = "Titel";
+"Content" = "Innehåll";
+"ContentIsNotText" = "Ej redigerbart innehåll (bild eller fil)";
+"RichTextEditWarning" = "Redigering tar bort all formatering.";

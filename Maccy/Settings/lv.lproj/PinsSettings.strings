@@ -1,0 +1,6 @@
+"Title" = "Piespraudes";
+"Key" = "Taustiņš";
+"Alias" = "Nosaukums";
+"Content" = "Saturs";
+"ContentIsNotText" = "Nerediģējams saturs (attēls vai fails)";
+"RichTextEditWarning" = "Rediģējot tiks atteikts viss formatējums.";

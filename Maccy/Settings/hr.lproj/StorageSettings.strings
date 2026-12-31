@@ -1,0 +1,12 @@
+"Title" = "Skladištenje";
+"Save" = "Spremi:";
+"Files" = "Datoteke";
+"Images" = "Slike";
+"Text" = "Tekst";
+"Size" = "Veličina:";
+"SizeTooltip" = "Broj elemenata koji se čuvaju u povijesti.\nZadano: 500. Najviše: 10000.";
+"SortBy" = "Redoslijed:";
+"LastCopiedAt" = "Vrijeme zadnje kopije";
+"FirstCopiedAt" = "Vrijeme prve kopije";
+"NumberOfCopies" = "Broj kopija";
+"CurrentSizeTooltip" = "Trenutna veličina na disku.";

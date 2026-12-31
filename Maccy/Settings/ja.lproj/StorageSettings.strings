@@ -1,0 +1,12 @@
+"Title" = "保管";
+"Save" = "保存：";
+"Files" = "ファイル";
+"Images" = "画像";
+"Text" = "テキスト";
+"Size" = "サイズ:";
+"SizeTooltip" = "履歴に保存する項目数。\nデフォルト：500。最大：10000。";
+"CurrentSizeTooltip" = "ディスク上の現在のサイズ。";
+"SortBy" = "並び替え:";
+"LastCopiedAt" = "最後にコピーした日時";
+"FirstCopiedAt" = "最初にコピーした日時";
+"NumberOfCopies" = "コピー回数";

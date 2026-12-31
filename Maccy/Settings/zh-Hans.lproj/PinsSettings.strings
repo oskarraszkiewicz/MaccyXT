@@ -1,0 +1,6 @@
+"Title" = "置顶项";
+"Key" = "键位";
+"Alias" = "标题";
+"Content" = "内容";
+"ContentIsNotText" = "不可编辑的内容（图像或文件）";
+"RichTextEditWarning" = "编辑将放弃所有格式化。";

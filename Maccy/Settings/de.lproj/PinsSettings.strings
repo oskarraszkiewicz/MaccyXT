@@ -1,0 +1,6 @@
+"Title" = "Angeheftete Einträge";
+"Key" = "Hotkey";
+"Alias" = "Titel";
+"Content" = "Inhalt";
+"ContentIsNotText" = "Nicht editierbarer Inhalt (Bild oder Datei)";
+"RichTextEditWarning" = "Bei der Bearbeitung werden alle Formatierungen verworfen.";

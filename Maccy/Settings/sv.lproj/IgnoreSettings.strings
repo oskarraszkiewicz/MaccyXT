@@ -1,0 +1,6 @@
+"Title" = "Ignorera";
+"ApplicationsTab" = "Appar";
+"IgnoredAppsDescription" = "Det är möjligt att ignorera kopieringar från vissa appar.\nObservera att detta sätt inte är helt tillförlitligt, så det är bättre att använda urklippstyper om möjligt.";
+"IgnoredAllAppsExceptListed" = "Ignorera alla appar utom de som listas";
+"PasteboardTypesTab" = "Urklippstyper";
+"RegexpTab" = "Reguljära uttryck";

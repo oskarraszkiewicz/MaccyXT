@@ -1,0 +1,27 @@
+"Title" = "一般";
+"LaunchAtLogin" = "登入時啟動";
+"Open" = "開啟：";
+"OpenTooltip" = "全局快捷键，用于打开应用程序。\n在按住修改器的同时重复按下主键将选择列表中的下一个项目。在此模式下，鬆開變量鍵將確認選擇並關閉彈出窗口。\n預設：⇧⌘C。";
+"Pin" = "釘選：";
+"Delete" = "刪除：";
+"ShowPreview" = "預覽：";
+"Behavior" = "行為：";
+"PasteAutomatically" = "自動貼上";
+"PasteWithoutFormatting" = "純文字貼上";
+"Exact" = "精確";
+"Fuzzy" = "模糊";
+"Regex" = "正規表示式";
+"Mixed" = "混合";
+
+"QuickSearchShortcut" = "快速搜尋：";
+"ExternalSearchMode" = "搜尋 App 和檔案";
+"EmojiSkinTone_dark" = "深色";
+"EmojiSkinTone_mediumDark" = "中深色";
+"ClipboardSearchMode" = "剪貼簿記錄比對";
+"EmojiSkinTone_standard" = "預設（黃色）";
+"DefaultCurrency" = "預設貨幣";
+"EmojiSkinTone" = "膚色";
+"EmojiSkinTone_medium" = "中等";
+"EmojiSkinTone_mediumLight" = "中淺色";
+"CurrencySearchHelp" = "依代碼或貨幣名稱搜尋，或輸入自訂值。按 Return 儲存。";
+"EmojiSkinTone_light" = "淺色";

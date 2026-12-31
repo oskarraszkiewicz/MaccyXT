@@ -1,0 +1,6 @@
+"Title" = "Ignora";
+"ApplicationsTab" = "Applicazioni";
+"IgnoredAppsDescription" = "È possibile ignorare le copie provenienti da alcune applicazioni.\nPrendi nota del fatto che il modo in cui questo funziona non è a prova di proiettile, quindi è meglio utilizzare tipi pasteboard quando possibile.";
+"IgnoredAllAppsExceptListed" = "Ignora tutte le applicazioni tranne elencate";
+"PasteboardTypesTab" = "Tipi";
+"RegexpTab" = "Espressioni regolari";

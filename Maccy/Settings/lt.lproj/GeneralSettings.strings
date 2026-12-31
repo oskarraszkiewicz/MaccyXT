@@ -1,0 +1,27 @@
+"Title" = "Bendra";
+"LaunchAtLogin" = "Paleisti prisijungus";
+"Open" = "Atidaryti:";
+"OpenTooltip" = "Pasaulinis spartusis klavišas programai atidaryti.\nPakartotinai paspaudus pagrindinį klavišą ir laikant modifikatorių, bus pasirinktas kitas sąrašo elementas. Šiuo režimu atleidus modifikavimo klavišus bus patvirtintas pasirinkimas ir uždarytas iškylantysis langas.\nNumatytasis: ⇧⌘C.";
+"Pin" = "Prisegti:";
+"Delete" = "Ištrinti:";
+"ShowPreview" = "Peržiūra:";
+"Behavior" = "Elgsena:";
+"PasteAutomatically" = "Įklijuoti automatiškai";
+"PasteWithoutFormatting" = "Įklijuoti be formatavimo";
+"Exact" = "Tikslus";
+"Fuzzy" = "Apytikslis";
+"Regex" = "Reguliarios išraiškos";
+"Mixed" = "Mišrus";
+
+"QuickSearchShortcut" = "Greitoji paieška:";
+"ExternalSearchMode" = "Ieškoti programų ir failų";
+"EmojiSkinTone_dark" = "Tamsus";
+"EmojiSkinTone_mediumDark" = "Vidutiniškai tamsus";
+"ClipboardSearchMode" = "Iškarpinės istorijos atitikmenys";
+"EmojiSkinTone_standard" = "Numatytasis (geltonas)";
+"DefaultCurrency" = "Numatytoji valiuta";
+"EmojiSkinTone" = "Odos atspalvis";
+"EmojiSkinTone_medium" = "Vidutinis";
+"EmojiSkinTone_mediumLight" = "Vidutiniškai šviesus";
+"CurrencySearchHelp" = "Ieškokite pagal kodą ar valiutos pavadinimą arba įveskite savo reikšmę. Norėdami išsaugoti, paspauskite Return.";
+"EmojiSkinTone_light" = "Šviesus";

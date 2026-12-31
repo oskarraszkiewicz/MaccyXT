@@ -1,0 +1,12 @@
+"Title" = "Storage";
+"Save" = "Save:";
+"Files" = "Files";
+"Images" = "Images";
+"Text" = "Text";
+"Size" = "History limit:";
+"SizeTooltip" = "Keep up to 10,000 items.";
+"CurrentSizeTooltip" = "Current size on disk.";
+"SortBy" = "Sort by:";
+"LastCopiedAt" = "Time of last copy";
+"FirstCopiedAt" = "Time of first copy";
+"NumberOfCopies" = "Number of copies";

@@ -1,0 +1,12 @@
+"Title" = "Historia";
+"Save" = "Zapisz:";
+"Files" = "Pliki";
+"Images" = "Obrazy";
+"Text" = "Tekst";
+"Size" = "Limit wpisów:";
+"SizeTooltip" = "Maksymalnie 10 000 wpisów.";
+"CurrentSizeTooltip" = "Bieżący rozmiar danych na dysku.";
+"SortBy" = "Sortuj według:";
+"LastCopiedAt" = "Ostatniego kopiowania";
+"FirstCopiedAt" = "Pierwszego kopiowania";
+"NumberOfCopies" = "Liczby skopiowań";

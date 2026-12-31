@@ -1,0 +1,9 @@
+"Title" = "Pokročilé";
+"TurnOff" = "Pozastavit ukládání do historie schránky";
+"TurnOffViaMenuIconDescription" = "Můžeš také kliknut na menu ikonu při stisknutí ⌥.\nPro ignorování následující kopie stiskni s ⌥⇧.";
+"ClearHistoryOnQuit" = "Vymazat historii při ukončení";
+"ClearHistoryOnQuitTooltip" = "Automaticky odebrat všechny nepřipnuté položky před ukončením aplikace.";
+"ClearSystemClipboard" = "Vymazat taky systémovou schránku";
+"ClearSystemClipboardTooltip" = "Pokud je povoleno, smazání historie smaže i aktuální systémovou schránku.";
+
+"PasteAsHashAlgorithms" = "Algoritmy hash pro Vložit jako";

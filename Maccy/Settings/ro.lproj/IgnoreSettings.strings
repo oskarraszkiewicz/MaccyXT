@@ -1,0 +1,6 @@
+"ApplicationsTab" = "Applicații";
+"PasteboardTypesTab" = "Tipuri „pasteboard”";
+"Title" = "Ignoră";
+"IgnoredAppsDescription" = "Este posibil să ignori copiile provenind din anumite aplicații.\nTotuși, ține cont că modul în care funcționează nu est infailibil, așa că este mai bine să folosești tipurile „pasteboard” atunci când este posibil.";
+"IgnoredAllAppsExceptListed" = "Ignoră toate aplicațiile cu excepția celor din listă";
+"RegexpTab" = "Expresii regulate";

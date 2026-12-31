@@ -1,0 +1,8 @@
+"Title" = "Zaawansowane";
+"ClearHistoryOnQuit" = "Czyść historię przy zamykaniu aplikacji";
+"ClearSystemClipboardTooltip" = "Wyczyszczenie historii usuwa też bieżącą zawartość schowka.";
+"TurnOff" = "Wstrzymaj zapisywanie historii schowka";
+"TurnOffViaMenuIconDescription" = "Kliknij ikonę z ⌥, by wstrzymać lub wznowić zapis. ⌥⇧ pomija jedno kopiowanie.";
+"ClearSystemClipboard" = "Wyczyść także schowek systemowy";
+"ClearHistoryOnQuitTooltip" = "Przy zamykaniu usuwa nieprzypięte wpisy.";
+"PasteAsHashAlgorithms" = "Wklej jako: skróty kryptograficzne";

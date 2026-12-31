@@ -1,0 +1,27 @@
+"Title" = "Allgemein";
+"LaunchAtLogin" = "Beim Anmelden starten";
+"Open" = "Öffnen:";
+"OpenTooltip" = "Globales Tastenkürzel zum Öffnen der Anwendung.\nEin wiederholtes Drücken der Haupttaste bei gleichzeitigem Halten der Modifikatortasten wählt das nächste Element in der Liste aus. In diesem Modus wird durch Loslassen der Modifikatortasten die Auswahl bestätigt und das Popup geschlossen.\nStandard: ⇧⌘C.";
+"Pin" = "Anheften:";
+"Delete" = "Löschen:";
+"ShowPreview" = "Vorschau:";
+"Behavior" = "Verhalten:";
+"PasteAutomatically" = "Automatisch einfügen";
+"PasteWithoutFormatting" = "Einfügen ohne Formatierung";
+"Exact" = "Exakt";
+"Fuzzy" = "Unscharf";
+"Regex" = "Reguläre Ausdrücke";
+"Mixed" = "Gemischt";
+
+"QuickSearchShortcut" = "Schnellsuche:";
+"ExternalSearchMode" = "Programme und Dateien suchen";
+"EmojiSkinTone_dark" = "Dunkel";
+"EmojiSkinTone_mediumDark" = "Mitteldunkel";
+"ClipboardSearchMode" = "Abgleich im Zwischenablageverlauf";
+"EmojiSkinTone_standard" = "Standard (gelb)";
+"DefaultCurrency" = "Standardwährung";
+"EmojiSkinTone" = "Hautton";
+"EmojiSkinTone_medium" = "Mittel";
+"EmojiSkinTone_mediumLight" = "Mittelhell";
+"CurrencySearchHelp" = "Suche nach Währungscode oder -name oder gib einen eigenen Wert ein. Drücke zum Sichern die Eingabetaste.";
+"EmojiSkinTone_light" = "Hell";

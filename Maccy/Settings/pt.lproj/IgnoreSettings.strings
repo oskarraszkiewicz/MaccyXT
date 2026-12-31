@@ -1,0 +1,6 @@
+"ApplicationsTab" = "Aplicações";
+"IgnoredAppsDescription" = "É possível ignorar cópias provenientes de determinados aplicações.\nPor favor, note que a forma como isso funciona não é infalível, por isso é melhor usar tipos de cópia quando possível.";
+"IgnoredAllAppsExceptListed" = "Ignorar todas as aplicações exceto as listadas";
+"PasteboardTypesTab" = "Tipos de cópia";
+"RegexpTab" = "Expressões regulares";
+"Title" = "Ignorar";

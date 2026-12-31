@@ -1,0 +1,6 @@
+"Title" = "Ignoriraj";
+"PasteboardTypesTab" = "Vrste lepenke";
+"RegexpTab" = "Regularni izrazi - Regex";
+"ApplicationsTab" = "Aplikacije";
+"IgnoredAppsDescription" = "Kopije, ki prihajajo iz določenih aplikacij, je mogoče prezreti.\nUpoštevajte, da način delovanja ni neprebojen, zato je bolje, da uporabite lepenke, kadar je to mogoče.";
+"IgnoredAllAppsExceptListed" = "Prezri vse aplikacije razen navedenih";

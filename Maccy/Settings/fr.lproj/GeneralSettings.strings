@@ -1,0 +1,27 @@
+"Title" = "Général";
+"LaunchAtLogin" = "Lancer au démarrage";
+"Open" = "Ouvrir :";
+"OpenTooltip" = "Touche de raccourci globale pour ouvrir l'application.\nUne pression répétée sur la touche principale tout en maintenant les modificateurs enfoncés permet de sélectionner l'élément suivant dans la liste. Dans ce mode, le relâchement des touches de modification confirmera la sélection et fermera la fenêtre contextuelle.\nPar défaut : ⇧⌘C.";
+"Pin" = "Épingler :";
+"Delete" = "Supprimer :";
+"ShowPreview" = "Aperçu :";
+"Behavior" = "Comportement :";
+"PasteAutomatically" = "Coller automatiquement";
+"PasteWithoutFormatting" = "Coller sans formatage";
+"Exact" = "Exacte";
+"Fuzzy" = "Approximative";
+"Regex" = "Expressions régulières";
+"Mixed" = "Mixte";
+
+"QuickSearchShortcut" = "Recherche rapide :";
+"ExternalSearchMode" = "Rechercher des apps et des fichiers";
+"EmojiSkinTone_dark" = "Foncé";
+"EmojiSkinTone_mediumDark" = "Moyennement foncé";
+"ClipboardSearchMode" = "Correspondance dans l’historique du presse-papiers";
+"EmojiSkinTone_standard" = "Par défaut (jaune)";
+"DefaultCurrency" = "Devise par défaut";
+"EmojiSkinTone" = "Teint de peau";
+"EmojiSkinTone_medium" = "Moyen";
+"EmojiSkinTone_mediumLight" = "Moyennement clair";
+"CurrencySearchHelp" = "Recherchez une devise par code ou par nom, ou saisissez votre valeur. Appuyez sur Retour pour enregistrer.";
+"EmojiSkinTone_light" = "Clair";

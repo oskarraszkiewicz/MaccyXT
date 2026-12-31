@@ -1,0 +1,12 @@
+"Title" = "Tárhely";
+"Save" = "Mentés:";
+"Files" = "Fájlok";
+"Images" = "Képek";
+"Text" = "Szöveg";
+"Size" = "Méret:";
+"SizeTooltip" = "Az előzményekben megőrzött elemek száma.\nAlapértelmezett: 500. Legfeljebb: 10000.";
+"CurrentSizeTooltip" = "Jelenlegi méret a lemezen.";
+"SortBy" = "Rendezés:";
+"LastCopiedAt" = "Utolsó másolás ideje";
+"FirstCopiedAt" = "Első másolás ideje";
+"NumberOfCopies" = "Másolások száma";

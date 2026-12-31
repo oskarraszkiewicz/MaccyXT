@@ -1,0 +1,6 @@
+"Title" = "Spelden";
+"Key" = "Sleutel";
+"Alias" = "Titel";
+"Content" = "Inhoud";
+"ContentIsNotText" = "Niet bewerkbare inhoud (afbeelding of bestand)";
+"RichTextEditWarning" = "Bewerken verwijdert alle opmaak.";

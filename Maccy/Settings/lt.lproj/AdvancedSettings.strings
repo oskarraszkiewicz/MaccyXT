@@ -1,0 +1,9 @@
+"Title" = "Išplėstiniai nustatymai";
+"TurnOff" = "Pristabdyti iškarpinės istorijos įrašymą";
+"TurnOffViaMenuIconDescription" = "Taip pat galite spustelėti meniu piktogramą paspaudę ⌥.\nJei norite ignoruoti tik kitą kopiją, spustelėkite paspaudę ⌥⇧.";
+"ClearHistoryOnQuit" = "Ištrinti istoriją išjungiant";
+"ClearHistoryOnQuitTooltip" = "Automatiškai pašalinti visus neprisegtus elementus prieš išjungiant programą.";
+"ClearSystemClipboard" = "Taip pat išvalyti sistemos iškarpinę";
+"ClearSystemClipboardTooltip" = "Jei ši funkcija įjungta, istorijos ištrynimas taip pat ištrina dabartinę sistemos iškarpinę.";
+
+"PasteAsHashAlgorithms" = "Maišos algoritmai „Įklijuoti kaip“ meniu";

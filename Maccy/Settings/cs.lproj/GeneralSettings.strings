@@ -1,0 +1,27 @@
+"Title" = "Obecné";
+"LaunchAtLogin" = "Spustit při přihlášení";
+"Open" = "Otevřít:";
+"OpenTooltip" = "Globální klávesová zkratka pro otevření aplikace.\nPakliže opakovaně stisknete hlavní klávesu a podržíte modifikátory, vyberete další položku v seznamu. V tomto režimu uvolnění modifikátorových kláves potvrdí výběr a zavře vyskakovací okno.\nVýchozí: ⇧⌘C.";
+"Pin" = "Připnout:";
+"Delete" = "Smazat:";
+"ShowPreview" = "Náhled:";
+"Behavior" = "Chování:";
+"PasteAutomatically" = "Vložit automaticky";
+"PasteWithoutFormatting" = "Vložit bez formátování";
+"Exact" = "Přesné";
+"Fuzzy" = "Přibližné";
+"Regex" = "Regulární výrazy";
+"Mixed" = "Smíšené";
+
+"QuickSearchShortcut" = "Rychlé hledání:";
+"ExternalSearchMode" = "Hledat aplikace a soubory";
+"EmojiSkinTone_dark" = "Tmavý";
+"EmojiSkinTone_mediumDark" = "Středně tmavý";
+"ClipboardSearchMode" = "Shoda v historii schránky";
+"EmojiSkinTone_standard" = "Výchozí (žlutý)";
+"DefaultCurrency" = "Výchozí měna";
+"EmojiSkinTone" = "Odstín pokožky";
+"EmojiSkinTone_medium" = "Střední";
+"EmojiSkinTone_mediumLight" = "Středně světlý";
+"CurrencySearchHelp" = "Hledejte podle kódu či názvu měny nebo zadejte vlastní hodnotu. Uložte stisknutím Return.";
+"EmojiSkinTone_light" = "Světlý";

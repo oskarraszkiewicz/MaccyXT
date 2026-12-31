@@ -1,0 +1,6 @@
+"Title" = "Merker";
+"Key" = "Nøkkel";
+"Alias" = "Tittel";
+"Content" = "Innhold";
+"ContentIsNotText" = "Ikke-redigerbart innhold (bilde eller fil)";
+"RichTextEditWarning" = "Hvis du redigerer, slettes all formatering.";

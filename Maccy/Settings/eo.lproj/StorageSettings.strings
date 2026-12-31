@@ -1,0 +1,12 @@
+"Text" = "Teksto";
+"Images" = "Bildoj";
+"Files" = "Dosieroj";
+"Save" = "Konservi:";
+"SortBy" = "Ordigi laŭ:";
+"Title" = "Konservado";
+"Size" = "Grando:";
+"SizeTooltip" = "Nombro de historiaj eroj konservotaj.\nDefaŭlte: 500. Maksimume: 10000.";
+"CurrentSizeTooltip" = "Nuna grando sur disko.";
+"LastCopiedAt" = "Momento de lasta kopio";
+"FirstCopiedAt" = "Momento de unua kopio";
+"NumberOfCopies" = "Nombro de kopioj";

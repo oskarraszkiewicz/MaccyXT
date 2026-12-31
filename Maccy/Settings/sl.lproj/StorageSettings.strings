@@ -1,0 +1,12 @@
+"Title" = "Shranjevanje";
+"Save" = "Shrani:";
+"Files" = "Datoteke";
+"Images" = "Slike";
+"Text" = "Besedilo";
+"Size" = "Velikost:";
+"SizeTooltip" = "Število elementov, ki se hranijo v zgodovini.\nPrivzeto: 500. Največ: 10000.";
+"CurrentSizeTooltip" = "Trenutna velikost na disku.";
+"SortBy" = "Razvrsti po:";
+"LastCopiedAt" = "Čas zadnjega kopiranja";
+"FirstCopiedAt" = "Čas prvega kopiranja";
+"NumberOfCopies" = "Število kopiranj";

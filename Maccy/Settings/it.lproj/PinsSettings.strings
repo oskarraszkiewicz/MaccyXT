@@ -1,0 +1,6 @@
+"Title" = "Bloccati";
+"Key" = "Chiave";
+"Alias" = "Titolo";
+"Content" = "Contenuto";
+"ContentIsNotText" = "Contenuto non modificabile (immagine o file)";
+"RichTextEditWarning" = "La modifica elimina tutta la formattazione.";

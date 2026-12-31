@@ -1,0 +1,9 @@
+"Title" = "Avancé";
+"TurnOff" = "Suspendre l’historique du presse-papiers";
+"TurnOffViaMenuIconDescription" = "Vous pouvez également cliquer sur l’icône du menu en appuyant sur ⌥.\nPour ignorer uniquement la copie suivante, cliquez avec ⌥⇧.";
+"ClearHistoryOnQuit" = "Effacer l’historique en quittant";
+"ClearHistoryOnQuitTooltip" = "Supprimez automatiquement tous les éléments non épinglés avant de quitter l’application.";
+"ClearSystemClipboard" = "Effacer également le presse-papiers du système";
+"ClearSystemClipboardTooltip" = "Lorsqu’elle est activée, l’effacement de l’historique effacera également le presse-papiers du système actuel.";
+
+"PasteAsHashAlgorithms" = "Algorithmes de hachage de « Coller sous forme de »";

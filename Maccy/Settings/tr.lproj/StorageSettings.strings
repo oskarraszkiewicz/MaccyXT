@@ -1,0 +1,12 @@
+"Title" = "Depolama";
+"Save" = "Kaydet:";
+"Files" = "Dosyalar";
+"Images" = "Görseller";
+"Text" = "Metin";
+"Size" = "Sayı:";
+"SizeTooltip" = "Geçmişte tutulacak öğe sayısı.\nSaptanmış: 500. En fazla: 10000.";
+"CurrentSizeTooltip" = "Diskteki geçerli boyut.";
+"SortBy" = "Şuna göre sırala:";
+"LastCopiedAt" = "Son kopyanın zamanı";
+"FirstCopiedAt" = "İlk kopyanın zamanı";
+"NumberOfCopies" = "Kopya sayısı";

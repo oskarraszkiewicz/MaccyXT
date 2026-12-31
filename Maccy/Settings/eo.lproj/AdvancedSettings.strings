@@ -1,0 +1,9 @@
+"Title" = "Altnivelaj agordoj";
+"TurnOff" = "Paŭzigi la registradon de la tonduja historio";
+"TurnOffViaMenuIconDescription" = "Vi ankaŭ povas klaki la menuikonon tenante ⌥.\nPor ignori nur la sekvan kopion, klaku tenante ⌥⇧.";
+"ClearHistoryOnQuit" = "Forigi la historion dum forlaso";
+"ClearHistoryOnQuitTooltip" = "Aŭtomate forigi ĉiujn nefiksitajn erojn antaŭ ol forlasi la aplikaĵon.";
+"ClearSystemClipboard" = "Forigi ankaŭ la sisteman tondujon";
+"ClearSystemClipboardTooltip" = "Kiam ŝaltita, forigo de la historio ankaŭ forigus la nunan sisteman tondujon.";
+
+"PasteAsHashAlgorithms" = "Hash-algoritmoj por Alglui kiel";

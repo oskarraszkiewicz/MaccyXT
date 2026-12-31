@@ -1,0 +1,9 @@
+"Title" = "進階";
+"TurnOff" = "暫停記錄剪貼簿歷史";
+"TurnOffViaMenuIconDescription" = "您也可以按住 ⌥ 並點擊選單圖示。\n要僅忽略下一次拷貝，請按住 ⌥⇧ 並點擊。";
+"ClearHistoryOnQuit" = "退出時清除歷史記錄";
+"ClearHistoryOnQuitTooltip" = "退出應用程式時自動移除所有未釘選的項目。";
+"ClearSystemClipboard" = "同時清除系統剪貼簿";
+"ClearSystemClipboardTooltip" = "啟用後，清除歷史記錄也會清除系統目前的剪貼簿。";
+
+"PasteAsHashAlgorithms" = "「貼上格式」雜湊演算法";

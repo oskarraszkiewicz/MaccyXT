@@ -1,0 +1,6 @@
+"Title" = "Zanemari";
+"ApplicationsTab" = "Programi";
+"IgnoredAppsDescription" = "Moguće je zanemariti kopije koje dolaze iz određenih programa.\nNapominjemo da taj način rada nije sto posto siguran, pa je bolje koristiti vrste međuspremnika kad je to moguće.";
+"IgnoredAllAppsExceptListed" = "Zanemarite sve aplikacije osim navedenih";
+"PasteboardTypesTab" = "Vrste međuspremnika";
+"RegexpTab" = "Regularni izrazi";

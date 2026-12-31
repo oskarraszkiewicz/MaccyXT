@@ -1,0 +1,27 @@
+"Title" = "一般";
+"LaunchAtLogin" = "ログイン時に実行";
+"Open" = "開く:";
+"OpenTooltip" = "アプリケーションを開くグローバルショートカットキー。\n修飾キーを押しながらメインキーを繰り返し押すと、リストの次の項目が選択されます。このモードでは、修飾キーを離すと選択が確定し、ポップアップが閉じます。\nデフォルト：⇧⌘C.";
+"Pin" = "ピン:";
+"Delete" = "デリート:";
+"ShowPreview" = "プレビュー:";
+"Behavior" = "動作:";
+"PasteAutomatically" = "自動的に貼り付け";
+"PasteWithoutFormatting" = "書式なしで貼り付け";
+"Exact" = "精密";
+"Fuzzy" = "あいまい";
+"Regex" = "正規表現";
+"Mixed" = "混合";
+
+"QuickSearchShortcut" = "クイック検索:";
+"ExternalSearchMode" = "アプリとファイルを検索";
+"EmojiSkinTone_dark" = "暗い";
+"EmojiSkinTone_mediumDark" = "やや暗い";
+"ClipboardSearchMode" = "クリップボード履歴の一致";
+"EmojiSkinTone_standard" = "初期設定（黄色）";
+"DefaultCurrency" = "通貨の初期設定";
+"EmojiSkinTone" = "肌の色";
+"EmojiSkinTone_medium" = "中間";
+"EmojiSkinTone_mediumLight" = "やや明るい";
+"CurrencySearchHelp" = "コードまたは通貨名で検索するか、値を入力してください。Returnキーを押すと保存されます。";
+"EmojiSkinTone_light" = "明るい";

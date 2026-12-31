@@ -1,0 +1,12 @@
+"SortBy" = "Lajitteluperuste:";
+"Size" = "Koko:";
+"Files" = "Tiedostot";
+"Title" = "Tallennustila";
+"FirstCopiedAt" = "Ensimmäisen kopioinnin aika";
+"LastCopiedAt" = "Viimeisimmän kopioinnin aika";
+"CurrentSizeTooltip" = "Nykyinen levynkäyttö.";
+"NumberOfCopies" = "Kopiointien määrä";
+"Save" = "Tallenna:";
+"Text" = "Teksti";
+"Images" = "Kuvat";
+"SizeTooltip" = "Säilytettävien historiakohteiden määrä.\nOletus: 500. Enintään: 10000.";

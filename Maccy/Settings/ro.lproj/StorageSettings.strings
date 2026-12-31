@@ -1,0 +1,12 @@
+"FirstCopiedAt" = "Data primei copii";
+"Title" = "Stocare";
+"Images" = "Imagini";
+"SizeTooltip" = "Numărul de elemente păstrate în istoric.\nImplicit: 500. Maximum: 10000.";
+"LastCopiedAt" = "Data ultimei copii";
+"NumberOfCopies" = "Numărul de copii";
+"SortBy" = "Sortare după:";
+"Size" = "Dimensiune:";
+"Save" = "Salvează:";
+"Text" = "Text";
+"Files" = "Fișiere";
+"CurrentSizeTooltip" = "Dimensiunea curentă pe disc.";

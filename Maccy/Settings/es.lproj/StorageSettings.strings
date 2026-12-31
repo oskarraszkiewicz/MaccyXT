@@ -1,0 +1,12 @@
+"Title" = "Almacenamiento";
+"Save" = "Almacenar:";
+"Files" = "Archivos";
+"Images" = "Imágenes";
+"Text" = "Texto";
+"Size" = "Tamaño máximo:";
+"SizeTooltip" = "Número de elementos que se guardan en el historial.\nPor defecto: 500. Máximo: 10000.";
+"CurrentSizeTooltip" = "Tamaño actual en disco.";
+"SortBy" = "Ordenar por:";
+"LastCopiedAt" = "Más nuevos, primero";
+"FirstCopiedAt" = "Más antiguos, primero";
+"NumberOfCopies" = "Número de copias";

@@ -1,0 +1,6 @@
+"ApplicationsTab" = "Lietotnes";
+"IgnoredAllAppsExceptListed" = "Ignorēt visas lietojumprogrammas, izņemot norādītās";
+"PasteboardTypesTab" = "Starpliktuves tipi";
+"RegexpTab" = "Regulārās izteiksmes";
+"Title" = "Ignorēt";
+"IgnoredAppsDescription" = "Ir iespējams ignorēt kopijas, kas nāk no noteiktām lietojumprogrammām.\nLūdzu, ņemiet vērā, ka tas var nedarboties visos gadījumos, tāpēc, kad vien iespējams, labāk noteikt starpliktuves datu tipus.";

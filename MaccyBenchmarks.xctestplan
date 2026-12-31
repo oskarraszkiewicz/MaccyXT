@@ -1,0 +1,46 @@
+{
+  "configurations" : [
+    {
+      "id" : "9C1B0F0A-7A3C-4C55-9E4D-1C2B3A4D5E6F",
+      "name" : "Benchmarks",
+      "options" : {
+        "environmentVariableEntries" : [
+          {
+            "isEnabled" : true,
+            "key" : "MACCY_RUN_BENCHMARKS",
+            "value" : "1"
+          }
+        ]
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "commandLineArgumentEntries" : [
+      {
+        "argument" : "enable-testing"
+      }
+    ],
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Maccy.xcodeproj",
+      "identifier" : "DAEE38421E3DBEB100DD2966",
+      "name" : "Maccy"
+    }
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Maccy.xcodeproj",
+        "identifier" : "DA360DAF1E3DF137005C6F6B",
+        "name" : "MaccyTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Maccy.xcodeproj",
+        "identifier" : "DA0EE7B5204657830025FC60",
+        "name" : "MaccyUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,0 +1,27 @@
+"Title" = "Genel";
+"LaunchAtLogin" = "Girişte başlat";
+"Open" = "Açmak:";
+"OpenTooltip" = "Uygulamayı açmak için global kısayol tuşu.\nDeğiştiricileri basılı tutarken ana tuşa tekrar basmak listedeki bir sonraki öğeyi seçecektir. Bu modda, değiştirici tuşların bırakılması seçimi onaylayacak ve açılır pencereyi kapatacaktır.\nVarsayılan: ⇧⌘C.";
+"Pin" = "İğnelemek:";
+"Delete" = "Silmek:";
+"ShowPreview" = "Önizleme:";
+"Behavior" = "Davranış:";
+"PasteAutomatically" = "Otomatik olarak yapıştır";
+"PasteWithoutFormatting" = "Biçimlendirme olmadan yapıştır";
+"Exact" = "Kesin";
+"Fuzzy" = "Bulanık";
+"Regex" = "Düzenli ifadeler";
+"Mixed" = "Karışık";
+
+"QuickSearchShortcut" = "Hızlı arama:";
+"ExternalSearchMode" = "Uygulamaları ve dosyaları ara";
+"EmojiSkinTone_dark" = "Koyu";
+"EmojiSkinTone_mediumDark" = "Orta-koyu";
+"ClipboardSearchMode" = "Pano geçmişi eşleşmesi";
+"EmojiSkinTone_standard" = "Varsayılan (sarı)";
+"DefaultCurrency" = "Varsayılan Para Birimi";
+"EmojiSkinTone" = "Ten rengi";
+"EmojiSkinTone_medium" = "Orta";
+"EmojiSkinTone_mediumLight" = "Orta-açık";
+"CurrencySearchHelp" = "Kod veya para birimi adına göre arayın ya da kendi değerinizi girin. Kaydetmek için Return tuşuna basın.";
+"EmojiSkinTone_light" = "Açık";

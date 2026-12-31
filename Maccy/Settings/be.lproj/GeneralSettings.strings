@@ -1,0 +1,27 @@
+"LaunchAtLogin" = "Запускаць пры логіне";
+"Open" = "Адчыніць:";
+"Delete" = "Выдаліць:";
+"ShowPreview" = "Перадпрагляд:";
+"Behavior" = "Паводзіны:";
+"PasteAutomatically" = "Аўтаматычна ўстаўляць";
+"PasteWithoutFormatting" = "Устаўляць без фарматавання";
+"Exact" = "Дакладны";
+"Fuzzy" = "Недакладны";
+"Regex" = "Рэгулярныя выразы";
+"Mixed" = "Змяшаны";
+"Title" = "Асноўныя";
+"OpenTooltip" = "Глабальная камбінацыя клавіш для адкрыцця праграмы.\nПаўторнае націсканне асноўнай клавішы з утрыманнем мадыфікатараў выбера наступны элемент у спісе. У гэтым рэжыме адпусканне клавіш-мадыфікатараў пацвердзіць выбар і закрые ўсплывальнае акно.\nПа змаўчанні: ⇧⌘C.";
+"Pin" = "Замацаваць:";
+
+"QuickSearchShortcut" = "Хуткі пошук:";
+"ExternalSearchMode" = "Пошук праграм і файлаў";
+"EmojiSkinTone_dark" = "Цёмны";
+"EmojiSkinTone_mediumDark" = "Умерана цёмны";
+"ClipboardSearchMode" = "Пошук у гісторыі буфера абмену";
+"EmojiSkinTone_standard" = "Па змаўчанні (жоўты)";
+"DefaultCurrency" = "Валюта па змаўчанні";
+"EmojiSkinTone" = "Адценне скуры";
+"EmojiSkinTone_medium" = "Сярэдні";
+"EmojiSkinTone_mediumLight" = "Умерана светлы";
+"CurrencySearchHelp" = "Шукайце паводле кода або назвы валюты ці ўвядзіце ўласнае значэнне. Націсніце Return, каб захаваць.";
+"EmojiSkinTone_light" = "Светлы";

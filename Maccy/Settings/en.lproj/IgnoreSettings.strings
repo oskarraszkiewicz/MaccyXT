@@ -1,0 +1,6 @@
+"Title" = "Ignore";
+"ApplicationsTab" = "Applications";
+"IgnoredAppsDescription" = "App detection isn’t always reliable. Prefer pasteboard types for sensitive data.";
+"IgnoredAllAppsExceptListed" = "Ignore all applications except listed";
+"PasteboardTypesTab" = "Pasteboard types";
+"RegexpTab" = "Regular expressions";

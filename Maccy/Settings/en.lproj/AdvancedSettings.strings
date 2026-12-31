@@ -1,0 +1,8 @@
+"Title" = "Advanced";
+"TurnOff" = "Pause clipboard history";
+"TurnOffViaMenuIconDescription" = "⌥-click the menu bar icon to pause or resume. ⌥⇧-click to skip one copy.";
+"ClearHistoryOnQuit" = "Clear history on quit";
+"ClearHistoryOnQuitTooltip" = "Removes unpinned items on quit.";
+"ClearSystemClipboard" = "Clear the system clipboard too";
+"ClearSystemClipboardTooltip" = "Clearing history also clears the current clipboard.";
+"PasteAsHashAlgorithms" = "Paste As: hashes";

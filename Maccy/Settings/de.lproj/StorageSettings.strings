@@ -1,0 +1,12 @@
+"Title" = "Speicher";
+"Save" = "Sichern:";
+"Files" = "Dateien";
+"Images" = "Bilder";
+"Text" = "Text";
+"Size" = "Verlauf:";
+"SizeTooltip" = "Anzahl der Einträge, die im Verlauf gespeichert werden.\nStandard: 500. Maximum: 10000.";
+"CurrentSizeTooltip" = "Aktuelle Größe auf der Festplatte.";
+"SortBy" = "Sortieren:";
+"LastCopiedAt" = "Zeitpunkt des letzten Eintrags";
+"FirstCopiedAt" = "Zeitpunkt des ersten Eintrags";
+"NumberOfCopies" = "Häufigkeit der Einträge";

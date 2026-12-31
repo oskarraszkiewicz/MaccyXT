@@ -1,0 +1,12 @@
+"Save" = "Gravar:";
+"Files" = "Ficheiros";
+"Images" = "Imagens";
+"Text" = "Texto";
+"Size" = "Tamanho:";
+"SizeTooltip" = "Número de elementos a manter no histórico.\nPredefinição: 500. Máximo: 10000.";
+"CurrentSizeTooltip" = "Tamanho atual no disco.";
+"SortBy" = "Ordenar por:";
+"LastCopiedAt" = "Data da última cópia";
+"FirstCopiedAt" = "Data da primeira cópia";
+"NumberOfCopies" = "Número de cópias";
+"Title" = "Armazenamento";

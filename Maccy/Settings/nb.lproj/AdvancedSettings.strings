@@ -1,0 +1,9 @@
+"Title" = "Avansert";
+"TurnOff" = "Sett utklippstavleloggen på pause";
+"TurnOffViaMenuIconDescription" = "Du kan også klikke på menyikonet med ⌥ trykket.\nFor å ignorere bare den neste kopien, klikk med ⌥⇧.";
+"ClearHistoryOnQuit" = "Tøm historikk når du slutter";
+"ClearHistoryOnQuitTooltip" = "Fjern alle ikke-festede elementer automatisk før du avslutter applikasjonen.";
+"ClearSystemClipboard" = "Tøm systemets utklippstavle også";
+"ClearSystemClipboardTooltip" = "Når den er aktivert, vil tømming av loggen også tømme gjeldende systemutklippstavle.";
+
+"PasteAsHashAlgorithms" = "Hashalgoritmer for Lim inn som";

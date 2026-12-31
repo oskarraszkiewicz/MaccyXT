@@ -1,0 +1,9 @@
+"TurnOff" = "Suspender o histórico da área de transferência";
+"TurnOffViaMenuIconDescription" = "Também pode clicar no ícone do menu com ⌥ pressionado.\nPara ignorar apenas a próxima cópia, clique com ⌥⇧.";
+"ClearHistoryOnQuit" = "Limpar histórico ao sair";
+"ClearHistoryOnQuitTooltip" = "Remova automaticamente todos os elementos não fixados antes de sair da aplicação.";
+"ClearSystemClipboard" = "Limpar também a área de transferência do sistema";
+"ClearSystemClipboardTooltip" = "Quando ativado, limpar o histórico também limparia a área de transferência atual do sistema.";
+"Title" = "Avançado";
+
+"PasteAsHashAlgorithms" = "Algoritmos de hash de “Colar como”";

@@ -1,0 +1,28 @@
+
+
+"QuickSearchShortcut" = "Pikahaku:";
+"OpenTooltip" = "Yleinen pikanäppäin appin avaamiseen.\nPäänäppäimen toistuva painaminen muunnosnäppäimet pohjassa valitsee seuraavan kohteen. Tässä tilassa muunnosnäppäinten vapautus vahvistaa valinnan ja sulkee ikkunan.\nOletus: ⇧⌘C.";
+"ExternalSearchMode" = "Hae appeja ja tiedostoja";
+"EmojiSkinTone_dark" = "Tumma";
+"ShowPreview" = "Esikatselu:";
+"EmojiSkinTone_mediumDark" = "Kesk tumma";
+"Pin" = "Kiinnitä:";
+"ClipboardSearchMode" = "Leikepöydän historian vastaavuus";
+"Open" = "Avaa:";
+"Exact" = "Tarkka";
+"PasteWithoutFormatting" = "Liitä ilman muotoiluja";
+"EmojiSkinTone_standard" = "Oletus (keltainen)";
+"PasteAutomatically" = "Liitä automaattisesti";
+"DefaultCurrency" = "Oletusvaluutta";
+"LaunchAtLogin" = "Käynnistä sisäänkirjautumisen yhteydessä";
+"EmojiSkinTone" = "Ihonväri";
+"Delete" = "Poista:";
+"Title" = "Yleiset";
+"EmojiSkinTone_medium" = "Keskitaso";
+"Regex" = "Säännölliset lausekkeet";
+"EmojiSkinTone_mediumLight" = "Keskivaalea";
+"Mixed" = "Yhdistetty";
+"Behavior" = "Toiminta:";
+"CurrencySearchHelp" = "Hae koodilla tai valuutan nimellä tai anna oma arvo. Tallenna painamalla rivinvaihtoa.";
+"EmojiSkinTone_light" = "Vaalea";
+"Fuzzy" = "Sumea";

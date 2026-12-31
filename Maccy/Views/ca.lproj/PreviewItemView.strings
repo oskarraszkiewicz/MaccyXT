@@ -1,0 +1,11 @@
+"Application" = "Aplicació:";
+"FirstCopyTime" = "Primera còpia:";
+"LastCopyTime" = "Última còpia:";
+"NumberOfCopies" = "Nombre de còpies:";
+"PinKey" = "Prem {pinKey} per fixar l’element.";
+"DeleteKey" = "Prem {deleteKey} per eliminar l’element.";
+"UnpinKey" = "Prem {pinKey} per desfixar l’element.";
+"OpenPreview" = "Prem {previewKey} per mostrar la previsualització.";
+"ClosePreview" = "Prem {previewKey} per amagar la previsualització.";
+"Dimensions" = "Dimensions:";
+"CopyExtractedText" = "Copia el text extret.";

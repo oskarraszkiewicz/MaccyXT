@@ -1,0 +1,9 @@
+"Title" = "Avancerad";
+"TurnOff" = "Pausa urklippshistoriken";
+"TurnOffViaMenuIconDescription" = "Du kan också klicka på menyikonen medan du håller ned ⌥.\nOm du bara vill ignorera nästa kopiering klickar du med ⌥⇧.";
+"ClearHistoryOnQuit" = "Rensa historiken när appen avslutas";
+"ClearHistoryOnQuitTooltip" = "Ta automatiskt bort alla ofästa objekt innan appen avslutas.";
+"ClearSystemClipboard" = "Rensa även systemurklippet";
+"ClearSystemClipboardTooltip" = "När det här är aktiverat rensas även det aktuella systemurklippet när historiken rensas.";
+
+"PasteAsHashAlgorithms" = "Hashalgoritmer för Klistra in som";

@@ -1,0 +1,27 @@
+"Title" = "Generali";
+"LaunchAtLogin" = "Apri al login";
+"Open" = "Aprire:";
+"OpenTooltip" = "Una pressione ripetuta del tasto principale mentre si tengono premuti i modificatori seleziona la voce successiva dell'elenco.\nIn questa modalità, rilasciando i tasti modificatori si conferma la selezione e si chiude il popup.\nDefault: ⇧⌘C.";
+"Pin" = "Bloccare:";
+"Delete" = "Cancellare:";
+"ShowPreview" = "Anteprima:";
+"Behavior" = "Comportamento:";
+"PasteAutomatically" = "Incolla automaticamente";
+"PasteWithoutFormatting" = "Incolla senza formattazione";
+"Exact" = "Esatta";
+"Fuzzy" = "Approssimata";
+"Regex" = "Espressioni regolari";
+"Mixed" = "Mista";
+
+"QuickSearchShortcut" = "Ricerca rapida:";
+"ExternalSearchMode" = "Cerca app e file";
+"EmojiSkinTone_dark" = "Scura";
+"EmojiSkinTone_mediumDark" = "Medio scura";
+"ClipboardSearchMode" = "Corrispondenze nella cronologia degli appunti";
+"EmojiSkinTone_standard" = "Di default (giallo)";
+"DefaultCurrency" = "Valuta di default";
+"EmojiSkinTone" = "Carnagione";
+"EmojiSkinTone_medium" = "Media";
+"EmojiSkinTone_mediumLight" = "Medio chiara";
+"CurrencySearchHelp" = "Cerca per codice o nome della valuta oppure inserisci un valore personalizzato. Premi Invio per salvare.";
+"EmojiSkinTone_light" = "Chiara";

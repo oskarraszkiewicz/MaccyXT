@@ -1,0 +1,6 @@
+"Title" = "Kitűzések";
+"Key" = "Gomb";
+"Alias" = "Cím";
+"Content" = "Tartalom";
+"ContentIsNotText" = "Nem szerkeszthető tartalom (kép vagy fájl)";
+"RichTextEditWarning" = "A szerkesztés elveti az összes formázást.";

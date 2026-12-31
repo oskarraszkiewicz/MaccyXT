@@ -1,0 +1,6 @@
+"Title" = "Elements fixats";
+"Key" = "Tecla";
+"Alias" = "Títol";
+"Content" = "Contingut";
+"ContentIsNotText" = "Contingut no editable (imatge o arxiu)";
+"RichTextEditWarning" = "Si l’edites, es perdrà tot el format.";

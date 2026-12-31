@@ -1,0 +1,6 @@
+"Title" = "Pins";
+"Key" = "Key";
+"Alias" = "Title";
+"Content" = "Content";
+"ContentIsNotText" = "Non-editable content (image or file)";
+"RichTextEditWarning" = "Editing will discard all formatting.";

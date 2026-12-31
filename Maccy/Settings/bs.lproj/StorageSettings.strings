@@ -1,0 +1,12 @@
+"Title" = "Pohrana";
+"Save" = "Snimi:";
+"Files" = "Datoteke";
+"Images" = "Slike";
+"Text" = "Tekst";
+"Size" = "Veličina:";
+"SizeTooltip" = "Broj stavki koje se čuvaju u historiji.\nZadano: 500. Najviše: 10000.";
+"SortBy" = "Poredaj po:";
+"LastCopiedAt" = "Vrijeme zadnje kopije";
+"FirstCopiedAt" = "Vrijeme prve kopije";
+"NumberOfCopies" = "Broj kopija";
+"CurrentSizeTooltip" = "Trenutna veličina na disku.";

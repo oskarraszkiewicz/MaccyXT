@@ -1,0 +1,6 @@
+"Title" = "Pini";
+"Key" = "Ključ";
+"Alias" = "Naslov";
+"Content" = "Vsebina";
+"ContentIsNotText" = "Vsebina, ki je ni mogoče urejati (slika ali datoteka)";
+"RichTextEditWarning" = "Pri urejanju se bodo izgubile vse oblike.";

@@ -1,0 +1,27 @@
+"Title" = "General";
+"LaunchAtLogin" = "Obre en iniciar sessió";
+"Open" = "Obre:";
+"OpenTooltip" = "Drecera global per obrir l’aplicació.\nSi tornes a prémer la tecla principal sense deixar anar les modificadores, se seleccionarà l’element següent. Deixa anar les modificadores per confirmar la selecció i tancar la finestra.\nPer omissió: ⇧⌘C.";
+"Pin" = "Fixa:";
+"Delete" = "Elimina:";
+"ShowPreview" = "Previsualització:";
+"Behavior" = "Comportament:";
+"PasteAutomatically" = "Enganxa automàticament";
+"PasteWithoutFormatting" = "Enganxa sense format";
+"Exact" = "Exacta";
+"Fuzzy" = "Aproximada";
+"Regex" = "Expressions regulars";
+"Mixed" = "Mixta";
+
+"QuickSearchShortcut" = "Cerca ràpida:";
+"ExternalSearchMode" = "Cerca apps i arxius";
+"EmojiSkinTone_dark" = "Fosc";
+"EmojiSkinTone_mediumDark" = "Mitjà fosc";
+"ClipboardSearchMode" = "Coincidències a l’historial del porta-retalls";
+"EmojiSkinTone_standard" = "Per omissió (groc)";
+"DefaultCurrency" = "Moneda per omissió";
+"EmojiSkinTone" = "To de pell";
+"EmojiSkinTone_medium" = "Mitjà";
+"EmojiSkinTone_mediumLight" = "Mitjà clar";
+"CurrencySearchHelp" = "Cerca pel codi o pel nom de la moneda, o introdueix un valor propi. Prem Retorn per desar-lo.";
+"EmojiSkinTone_light" = "Clar";

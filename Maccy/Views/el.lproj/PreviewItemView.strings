@@ -1,0 +1,11 @@
+"Application" = "Εφαρμογή:";
+"FirstCopyTime" = "Ώρα πρώτης αντιγραφής:";
+"LastCopyTime" = "Ώρα τελευταίας αντιγραφής:";
+"NumberOfCopies" = "Αριθμός αντιγραφών:";
+"PinKey" = "Πάτησε {pinKey} για καρφίτσωμα.";
+"DeleteKey" = "Πάτησε {deleteKey} για διαγραφή.";
+"UnpinKey" = "Πάτησε {pinKey} για ξεκαρφίτσωμα.";
+"OpenPreview" = "Πατήστε {previewKey} για εμφάνιση της προεπισκόπησης.";
+"ClosePreview" = "Πατήστε {previewKey} για απόκρυψη της προεπισκόπησης.";
+"Dimensions" = "Διαστάσεις:";
+"CopyExtractedText" = "Αντιγραφή εξαγμένου κειμένου.";

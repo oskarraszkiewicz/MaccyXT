@@ -1,0 +1,6 @@
+"Title" = "Ignorieren";
+"ApplicationsTab" = "Anwendungen";
+"IgnoredAppsDescription" = "Es ist möglich, kopierte Elemente von bestimmten Anwendungen zu ignorieren.\nBitte beachte, dass diese Methode nicht hundertprozentig zuverlässig funktioniert. Daher ist es besser, wenn möglich Pasteboard-Typen zu verwenden.";
+"IgnoredAllAppsExceptListed" = "Ignorieren Sie alle Anwendungen außer den aufgelisteten";
+"PasteboardTypesTab" = "Pasteboard Typen";
+"RegexpTab" = "Reguläre Ausdrücke";

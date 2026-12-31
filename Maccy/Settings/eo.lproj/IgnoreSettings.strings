@@ -1,0 +1,6 @@
+"Title" = "Ignori";
+"ApplicationsTab" = "Aplikaĵoj";
+"IgnoredAppsDescription" = "Eblas ignori kopiojn el iuj aplikaĵoj.\nLa funkciado ne estas tute fidinda, do prefere uzu tipojn de tondujo kiam eblas.";
+"IgnoredAllAppsExceptListed" = "Ignori ĉiujn aplikaĵojn krom la listigitajn";
+"PasteboardTypesTab" = "Tipoj de tondujo";
+"RegexpTab" = "Regulaj esprimoj";

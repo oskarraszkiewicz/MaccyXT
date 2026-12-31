@@ -1,0 +1,9 @@
+"ClearSystemClipboardTooltip" = "Kun käytössä, historian tyhjentäminen tyhjentää myös nykyisen järjestelmän leikepöydän.";
+"TurnOffViaMenuIconDescription" = "Voit myös napsauttaa valikkokuvaketta ⌥-näppäin painettuna.\nJos haluat ohittaa vain seuraavan kopioinnin, napsauta ⌥⇧-näppäimet painettuina.";
+"TurnOff" = "Keskeytä leikepöytähistorian tallennus";
+"Title" = "Lisäasetukset";
+"ClearHistoryOnQuit" = "Tyhjennä historia lopetettaessa";
+"ClearSystemClipboard" = "Tyhjennä myös järjestelmän leikepöytä";
+"ClearHistoryOnQuitTooltip" = "Poista kaikki kiinnittämättömät kohteet automaattisesti ennen appin lopettamista.";
+
+"PasteAsHashAlgorithms" = "Liitä muodossa -valikon tiivistealgoritmit";

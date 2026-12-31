@@ -1,0 +1,12 @@
+"Title" = "Lagring";
+"Save" = "Spara:";
+"Files" = "Filer";
+"Images" = "Bilder";
+"Text" = "Text";
+"Size" = "Storlek:";
+"SizeTooltip" = "Antal historikobjekt som ska behållas.\nStandard: 500. Max: 10000.";
+"CurrentSizeTooltip" = "Aktuell storlek på disk.";
+"SortBy" = "Sortera efter:";
+"LastCopiedAt" = "Tid för senaste kopiering";
+"FirstCopiedAt" = "Tid för första kopiering";
+"NumberOfCopies" = "Antal kopior";

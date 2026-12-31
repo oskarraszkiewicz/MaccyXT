@@ -1,0 +1,6 @@
+"Title" = "Prisegtukai";
+"Key" = "Klavišas";
+"Alias" = "Pavadinimas";
+"Content" = "Turinys";
+"ContentIsNotText" = "Neredaguojamas turinys (vaizdas arba failas)";
+"RichTextEditWarning" = "Redaguojant bus panaikintas visas formatavimas.";

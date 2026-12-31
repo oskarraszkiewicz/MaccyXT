@@ -1,0 +1,6 @@
+"Title" = "Anclas";
+"Key" = "Clave";
+"Alias" = "Título";
+"Content" = "Contenido";
+"ContentIsNotText" = "Contenido no editable (imagen o archivo)";
+"RichTextEditWarning" = "La edición descartará todo el formato.";

@@ -1,0 +1,9 @@
+"Title" = "Avançat";
+"TurnOff" = "Posa en pausa l’historial del porta-retalls";
+"TurnOffViaMenuIconDescription" = "També pots fer clic a la icona del menú mentre prems ⌥.\nPer ignorar només la còpia següent, fes clic mentre prems ⌥⇧.";
+"ClearHistoryOnQuit" = "Buida l’historial en sortir";
+"ClearHistoryOnQuitTooltip" = "Elimina automàticament els elements no fixats abans de sortir de l’aplicació.";
+"ClearSystemClipboard" = "Buida també el porta-retalls del sistema";
+"ClearSystemClipboardTooltip" = "Si actives aquesta opció, en buidar l’historial també s’esborrarà el contingut actual del porta-retalls del sistema.";
+
+"PasteAsHashAlgorithms" = "Algorismes de resum d’«Enganxa com a»";

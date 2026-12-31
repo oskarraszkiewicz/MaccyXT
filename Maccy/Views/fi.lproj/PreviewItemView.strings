@@ -1,0 +1,12 @@
+"LastCopyTime" = "Viimeisimmän kopioinnin aika:";
+"PinKey" = "Kiinnitä painamalla {pinKey}.";
+"DeleteKey" = "Poista painamalla {deleteKey}.";
+"NumberOfCopies" = "Kopiointien määrä:";
+"FirstCopyTime" = "Ensimmäisen kopioinnin aika:";
+"Application" = "Appi:";
+"OpenPreview" = "Paina {previewKey} näyttääksesi esikatselun.";
+"ClosePreview" = "Paina {previewKey} piilottaaksesi esikatselun.";
+
+"UnpinKey" = "Irrota painamalla {pinKey}.";
+"Dimensions" = "Mitat:";
+"CopyExtractedText" = "Kopioi poimittu teksti.";

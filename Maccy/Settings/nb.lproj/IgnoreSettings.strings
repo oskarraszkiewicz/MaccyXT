@@ -1,0 +1,6 @@
+"Title" = "Overse";
+"ApplicationsTab" = "Applikasjoner";
+"IgnoredAppsDescription" = "Det er mulig å ignorere kopier som kommer fra bestemte applikasjoner.\nVær oppmerksom på at måten den fungerer ikke er skuddsikker, så det er bedre å bruke papptypetyper når det er mulig.";
+"IgnoredAllAppsExceptListed" = "Ignorer alle applikasjoner unntatt de oppførte";
+"PasteboardTypesTab" = "Typer";
+"RegexpTab" = "Vanlig uttrykk";

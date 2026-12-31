@@ -1,0 +1,12 @@
+"Title" = "Glabāšana";
+"Save" = "Saglabāt:";
+"Files" = "Datnes";
+"Images" = "Attēlus";
+"Text" = "Tekstus";
+"Size" = "Vienumu skaits:";
+"SizeTooltip" = "Saglabājamo vēstures vienumu skaits.\nNoklusējums: 500. Maksimums: 10000.";
+"CurrentSizeTooltip" = "Pašreizējais izmērs diskā.";
+"SortBy" = "Kārtot pēc:";
+"LastCopiedAt" = "Pēdējās kopijas laiks";
+"FirstCopiedAt" = "Pirmās kopijas laiks";
+"NumberOfCopies" = "Kopiju skaits";

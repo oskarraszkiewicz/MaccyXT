@@ -1,0 +1,6 @@
+"Title" = "Ignoriši";
+"ApplicationsTab" = "Aplikacije";
+"IgnoredAppsDescription" = "Moguće je zanemariti kopije koje dolaze iz određenih aplikacija.\nNapominjemo da način na koji radi nije u potpunosti precizan, pa je bolje koristiti tipove zalijepljenih stavki kada je to moguće.";
+"IgnoredAllAppsExceptListed" = "Zanemarite sve aplikacije osim navedenih";
+"PasteboardTypesTab" = "Vrste zalijepljenih stavki";
+"RegexpTab" = "Regularni izrazi";

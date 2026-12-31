@@ -1,0 +1,9 @@
+"TurnOffViaMenuIconDescription" = "Varat arī noklikšķināt uz izvēlnes ikonas, nospiežot ⌥.\nLai ignorētu tikai nākamo kopiju, noklikšķiniet ar ⌥ ⇧.";
+"ClearHistoryOnQuit" = "Notīrīt vēsturi, izejot no programmas";
+"Title" = "Papildu";
+"ClearHistoryOnQuitTooltip" = "Pirms lietojumprogrammas aizvēršanas automātiski notīrīt visus nepiespraustos vienumus.";
+"TurnOff" = "Pauzēt starpliktuves vēstures saglabāšanu";
+"ClearSystemClipboard" = "Notīrīt arī sistēmas starpliktuvi";
+"ClearSystemClipboardTooltip" = "Ja šī opcija ir iespējota, vēstures notīrīšana notīrīs arī pašreizējo sistēmas starpliktuvi.";
+
+"PasteAsHashAlgorithms" = "Jaucējalgoritmi izvēlnei Ielīmēt kā";

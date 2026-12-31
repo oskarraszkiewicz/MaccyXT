@@ -1,0 +1,27 @@
+"Title" = "Opće";
+"LaunchAtLogin" = "Pokreni nakon prijave";
+"Open" = "Otvoriti:";
+"OpenTooltip" = "Globalna tipkovnica prečaca za otvaranje aplikacije.\nPonovljenim pritiskom na glavnu tipku dok držite modifikatore odabrat ćete sljedeću stavku na popisu. U ovom načinu rada, otpuštanjem modifikatorskih tipki potvrdit ćete odabir i zatvoriti skočni prozor.\nZadano: ⇧⌘C.";
+"Pin" = "Prikačiti:";
+"Delete" = "Izbrisati:";
+"ShowPreview" = "Pregled:";
+"Behavior" = "Ponašanje:";
+"PasteAutomatically" = "Umetni automatski";
+"PasteWithoutFormatting" = "Umetni neformatirano";
+"Exact" = "Točno";
+"Fuzzy" = "Netočno";
+"Regex" = "Regularni izrazi";
+"Mixed" = "Mješoviti";
+
+"QuickSearchShortcut" = "Brzo pretraživanje:";
+"ExternalSearchMode" = "Traži aplikacije i datoteke";
+"EmojiSkinTone_dark" = "Tamni";
+"EmojiSkinTone_mediumDark" = "Srednje tamni";
+"ClipboardSearchMode" = "Podudaranje u povijesti međuspremnika";
+"EmojiSkinTone_standard" = "Zadani (žuti)";
+"DefaultCurrency" = "Zadana valuta";
+"EmojiSkinTone" = "Ton kože";
+"EmojiSkinTone_medium" = "Srednji";
+"EmojiSkinTone_mediumLight" = "Srednje svijetli";
+"CurrencySearchHelp" = "Tražite po kodu ili nazivu valute ili unesite vlastitu vrijednost. Pritisnite Return za spremanje.";
+"EmojiSkinTone_light" = "Svijetli";

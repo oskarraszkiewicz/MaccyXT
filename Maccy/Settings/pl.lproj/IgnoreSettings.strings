@@ -1,0 +1,6 @@
+"Title" = "Pomijanie";
+"ApplicationsTab" = "Aplikacje";
+"IgnoredAppsDescription" = "Rozpoznawanie aplikacji bywa zawodne. Przy poufnych danych lepiej pomijać typy danych schowka.";
+"IgnoredAllAppsExceptListed" = "Pomijaj wszystkie aplikacje poza wymienionymi";
+"PasteboardTypesTab" = "Typy danych schowka";
+"RegexpTab" = "Wyrażenia regularne";

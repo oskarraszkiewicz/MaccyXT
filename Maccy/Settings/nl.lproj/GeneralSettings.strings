@@ -1,0 +1,27 @@
+"Title" = "Algemeen";
+"LaunchAtLogin" = "Start bij inloggen";
+"Open" = "Openen:";
+"OpenTooltip" = "Algemene sneltoets om de applicatie te openen.\nEen herhaalde druk op de hoofdtoets terwijl de modificatietoetsen ingedrukt worden gehouden, selecteert het volgende item in de lijst. In deze modus zal het loslaten van de modificatietoetsen de selectie bevestigen en het popupvenster sluiten.\nStandaard: ⇧⌘C.";
+"Pin" = "Vastzetten:";
+"Delete" = "Verwijder:";
+"ShowPreview" = "Voorbeeld:";
+"Behavior" = "Gedrag:";
+"PasteAutomatically" = "Plak automatisch";
+"PasteWithoutFormatting" = "Plakken zonder opmaak";
+"Exact" = "Exact";
+"Fuzzy" = "Vage";
+"Regex" = "Reguliere expressies";
+"Mixed" = "Gemengd";
+
+"QuickSearchShortcut" = "Snel zoeken:";
+"ExternalSearchMode" = "Apps en bestanden zoeken";
+"EmojiSkinTone_dark" = "Donker";
+"EmojiSkinTone_mediumDark" = "Gemiddeld donker";
+"ClipboardSearchMode" = "Overeenkomst in klembordgeschiedenis";
+"EmojiSkinTone_standard" = "Standaard (geel)";
+"DefaultCurrency" = "Standaardvaluta";
+"EmojiSkinTone" = "Huidskleur";
+"EmojiSkinTone_medium" = "Gemiddeld";
+"EmojiSkinTone_mediumLight" = "Gemiddeld licht";
+"CurrencySearchHelp" = "Zoek op code of valutanaam, of voer je eigen waarde in. Druk op Return om op te slaan.";
+"EmojiSkinTone_light" = "Licht";

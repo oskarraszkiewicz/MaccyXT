@@ -1,0 +1,27 @@
+"LaunchAtLogin" = "Iniciar no login";
+"Open" = "Abrir:";
+"OpenTooltip" = "Tecla de atalho global para abrir a aplicação.\nUma pressão repetida da tecla principal enquanto mantém as teclas modificadoras premidas irá selecionar o elemento seguinte na lista. Neste modo, soltar as teclas modificadoras confirmará a seleção e fechará o pop-up.\nPadrão: ⇧⌘C.";
+"Pin" = "Fixar:";
+"Delete" = "Apagar:";
+"Behavior" = "Comportamento:";
+"PasteAutomatically" = "Colar automaticamente";
+"PasteWithoutFormatting" = "Colar sem formatação";
+"Exact" = "Exata";
+"Regex" = "Expressões regulares";
+"Mixed" = "Mista";
+"Title" = "Geral";
+"Fuzzy" = "Difuso";
+"ShowPreview" = "Pré-visualizar:";
+
+"QuickSearchShortcut" = "Pesquisa rápida:";
+"ExternalSearchMode" = "Pesquisar aplicações e ficheiros";
+"EmojiSkinTone_dark" = "Escuro";
+"EmojiSkinTone_mediumDark" = "Médio-escuro";
+"ClipboardSearchMode" = "Correspondência no histórico da área de transferência";
+"EmojiSkinTone_standard" = "Predefinição (amarelo)";
+"DefaultCurrency" = "Moeda predefinida";
+"EmojiSkinTone" = "Tom de pele";
+"EmojiSkinTone_medium" = "Médio";
+"EmojiSkinTone_mediumLight" = "Médio-claro";
+"CurrencySearchHelp" = "Pesquise pelo código ou nome da moeda ou introduza um valor. Prima Return para guardar.";
+"EmojiSkinTone_light" = "Claro";

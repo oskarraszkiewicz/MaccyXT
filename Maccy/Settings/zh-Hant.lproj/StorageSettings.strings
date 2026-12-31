@@ -1,0 +1,12 @@
+"Title" = "儲存";
+"Save" = "儲存：";
+"Files" = "檔案";
+"Images" = "圖片";
+"Text" = "文字";
+"Size" = "大小：";
+"SizeTooltip" = "要保留的歷史記錄筆數。\n預設值：500。最大值：10000。";
+"CurrentSizeTooltip" = "目前在磁碟上的大小。";
+"SortBy" = "排序方式：";
+"LastCopiedAt" = "上次拷貝時間";
+"FirstCopiedAt" = "首次拷貝時間";
+"NumberOfCopies" = "拷貝次數";

@@ -1,0 +1,48 @@
+xcuserdata/
+.decox/
+Maccy.xcodeproj/project.xcworkspace/xcshareddata/*
+!Maccy.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+Maccy.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/*
+!Maccy.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+.idea
+.DS_Store
+Maccy/.DS_Store
+/build/
+/target/
+*.profraw
+__pycache__/
+*.py[cod]
+
+# Local build, test, and profiling output
+/.build/
+/DerivedData/
+*.xcarchive/
+*.xcresult/
+*.xcactivitylog
+*.profdata
+*.log
+
+# Editor backups and temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+*.swp
+*.swo
+
+# Local credentials (publish only deliberately sanitized examples)
+.env
+.env.*
+!.env.example
+!.env.template
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+
+# Machine-specific release evidence, not public documentation
+/docs/release-validation.md

@@ -1,0 +1,6 @@
+"Title" = "Pribadače";
+"Key" = "Tipka";
+"Alias" = "Naslov";
+"Content" = "Sadržaj";
+"ContentIsNotText" = "Sadržaj koji se ne može uređivati (slika ili datoteka)";
+"RichTextEditWarning" = "Uređivanjem će se odbaciti svo formatiranje.";

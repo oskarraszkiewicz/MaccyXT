@@ -1,0 +1,6 @@
+"Title" = "Negeer";
+"ApplicationsTab" = "Applicaties";
+"IgnoredAppsDescription" = "Het is mogelijk om kopieën van bepaalde toepassingen te negeren.\nHoud er rekening mee dat de manier waarop het werkt niet perfect is, dus het is beter om, indien mogelijk, plakbordtypes te gebruiken.";
+"IgnoredAllAppsExceptListed" = "Negeer alle apps behalve de vermelde";
+"PasteboardTypesTab" = "Typen plakbord";
+"RegexpTab" = "Reguliere expressies";

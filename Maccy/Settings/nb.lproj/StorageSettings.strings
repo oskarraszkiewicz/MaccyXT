@@ -1,0 +1,12 @@
+"Title" = "Lagring";
+"Save" = "Lagre:";
+"Files" = "Filer";
+"Images" = "Bilder";
+"Text" = "Tekst";
+"Size" = "Størrelse:";
+"SizeTooltip" = "Antall elementer som beholdes i historikken.\nStandard: 500. Maksimum: 10000.";
+"CurrentSizeTooltip" = "Gjeldende størrelse på disken.";
+"SortBy" = "Sorter etter:";
+"LastCopiedAt" = "Tidspunkt siste kopiering";
+"FirstCopiedAt" = "Tidspunkt første kopiering";
+"NumberOfCopies" = "Antall ganger kopiert";

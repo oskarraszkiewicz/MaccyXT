@@ -1,0 +1,6 @@
+"ApplicationsTab" = "Apit";
+"RegexpTab" = "Säännölliset lausekkeet";
+"IgnoredAllAppsExceptListed" = "Ohita kaikki muut paitsi luetellut apit";
+"PasteboardTypesTab" = "Leikepöydän tyypit";
+"IgnoredAppsDescription" = "Voit ohittaa tietyistä apeista tulevat kopiot.\nHuomaa, ettei tämä ole täysin varmaa; käytä mahdollisuuksien mukaan leikepöydän tyyppejä.";
+"Title" = "Ohita";

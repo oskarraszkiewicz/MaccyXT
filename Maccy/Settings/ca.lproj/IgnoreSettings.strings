@@ -1,0 +1,6 @@
+"Title" = "Ignora";
+"ApplicationsTab" = "Aplicacions";
+"IgnoredAppsDescription" = "Ignora les còpies provinents de determinades aplicacions.\nLa detecció no sempre és fiable. Si pots, utilitza els tipus de dades del porta-retalls.";
+"IgnoredAllAppsExceptListed" = "Ignora totes les aplicacions excepte les de la llista";
+"PasteboardTypesTab" = "Tipus de dades del porta-retalls";
+"RegexpTab" = "Expressions regulars";

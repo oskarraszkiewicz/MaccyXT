@@ -1,0 +1,12 @@
+"Title" = "存储";
+"Save" = "保存：";
+"Files" = "文件";
+"Images" = "图像";
+"Text" = "文本";
+"Size" = "数量：";
+"SizeTooltip" = "要保留的历史记录条数。\n默认值：500。最大值：10000。";
+"CurrentSizeTooltip" = "磁盘上的当前大小。";
+"SortBy" = "排序方式：";
+"LastCopiedAt" = "上次复制时间";
+"FirstCopiedAt" = "首次复制时间";
+"NumberOfCopies" = "复制次数";

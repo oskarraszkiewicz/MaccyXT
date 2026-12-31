@@ -1,0 +1,6 @@
+"Title" = "Przypięte";
+"Key" = "Klawisz";
+"Alias" = "Tytuł";
+"Content" = "Treść";
+"ContentIsNotText" = "Treść, której nie można edytować (obraz lub plik)";
+"RichTextEditWarning" = "Edycja spowoduje usunięcie całego formatowania.";

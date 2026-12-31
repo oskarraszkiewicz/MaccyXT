@@ -1,0 +1,12 @@
+"Title" = "Opslag";
+"Save" = "Opslaan:";
+"Files" = "Bestanden";
+"Images" = "Afbeeldingen";
+"Text" = "Tekst";
+"Size" = "Grootte:";
+"SizeTooltip" = "Aantal te bewaren geschiedenisitems.\nStandaard: 500. Maximum: 10000.";
+"CurrentSizeTooltip" = "Huidige grootte op schijf.";
+"SortBy" = "Sorteer op:";
+"LastCopiedAt" = "Tijd van laatste kopie";
+"FirstCopiedAt" = "Tijd van eerste kopie";
+"NumberOfCopies" = "Aantal kopieën";

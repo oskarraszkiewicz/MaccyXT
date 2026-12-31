@@ -1,0 +1,6 @@
+"Title" = "Ignorer";
+"ApplicationsTab" = "Applications";
+"IgnoredAppsDescription" = "Il est possible d’ignorer les copies provenant de certaines applications.\nVeuillez noter que la façon dont cela fonctionne n’est pas infaillible, il est donc préférable de filtrer le type de presse-papier lorsque cela est possible.";
+"IgnoredAllAppsExceptListed" = "Ignorer toutes les applications sauf celles listées";
+"PasteboardTypesTab" = "Types";
+"RegexpTab" = "Expressions régulières";

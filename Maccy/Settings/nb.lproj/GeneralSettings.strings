@@ -1,0 +1,27 @@
+"Title" = "Generelt";
+"LaunchAtLogin" = "Oppstart ved innlogging";
+"Open" = "Åpen:";
+"OpenTooltip" = "Global hurtigtast for å åpne programmet.\nEt gjentatt trykk på hovedtasten mens modifikatortasten holdes inne, velger neste element i listen. I denne modusen vil du bekrefte valget og lukke popup-vinduet ved å slippe modifikatortastene.\nStandard: ⇧⌘C.";
+"Pin" = "Merke:";
+"Delete" = "Slett:";
+"ShowPreview" = "Forhåndsvisning:";
+"Behavior" = "Oppførsel:";
+"PasteAutomatically" = "Lim in automatisk";
+"PasteWithoutFormatting" = "Lim inn uten formattering";
+"Exact" = "Nøyaktig";
+"Fuzzy" = "Omtrentlig";
+"Regex" = "Vanlig uttrykk";
+"Mixed" = "Blandet";
+
+"QuickSearchShortcut" = "Hurtigsøk:";
+"ExternalSearchMode" = "Søk etter apper og filer";
+"EmojiSkinTone_dark" = "Mørk";
+"EmojiSkinTone_mediumDark" = "Middels mørk";
+"ClipboardSearchMode" = "Treff i utklippstavlehistorikk";
+"EmojiSkinTone_standard" = "Standard (gul)";
+"DefaultCurrency" = "Standardvaluta";
+"EmojiSkinTone" = "Hudtone";
+"EmojiSkinTone_medium" = "Middels";
+"EmojiSkinTone_mediumLight" = "Middels lys";
+"CurrencySearchHelp" = "Søk etter kode eller valutanavn, eller skriv inn en egen verdi. Trykk på Retur for å lagre.";
+"EmojiSkinTone_light" = "Lys";

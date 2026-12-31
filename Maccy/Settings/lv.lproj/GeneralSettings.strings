@@ -1,0 +1,27 @@
+"Title" = "Vispārīgi";
+"LaunchAtLogin" = "Palaist lietotni pieteikšanās laikā";
+"Open" = "Atvērt:";
+"OpenTooltip" = "Globālais īsceļu taustiņš, lai atvērtu programmu.\nPakāpeniski nospiežot galveno taustiņu, vienlaikus turot modifikatorus, tiek atlasīts nākamais elements sarakstā. Šajā režīmā, atlaižot modifikatoru taustiņus, tiks apstiprināta izvēle un aizvērts uznirstošais logs.\nNo noklusējuma: ⇧⌘C.";
+"Pin" = "Piespraust:";
+"Delete" = "Dzēst:";
+"ShowPreview" = "Priekšskatījums:";
+"Behavior" = "Rīcība:";
+"PasteAutomatically" = "Ielīmēt automātiski";
+"PasteWithoutFormatting" = "Ielīmēt bez formatējuma";
+"Exact" = "Precīzi";
+"Fuzzy" = "Fazimeklēšana";
+"Regex" = "Regulārās izteiksmes";
+"Mixed" = "Jaukti";
+
+"QuickSearchShortcut" = "Ātrā meklēšana:";
+"ExternalSearchMode" = "Meklēt lietotnes un failus";
+"EmojiSkinTone_dark" = "Tumšs";
+"EmojiSkinTone_mediumDark" = "Vidēji tumšs";
+"ClipboardSearchMode" = "Starpliktuves vēstures atbilstība";
+"EmojiSkinTone_standard" = "Noklusējums (dzeltens)";
+"DefaultCurrency" = "Noklusējuma valūta";
+"EmojiSkinTone" = "Ādas tonis";
+"EmojiSkinTone_medium" = "Vidējs";
+"EmojiSkinTone_mediumLight" = "Vidēji gaišs";
+"CurrencySearchHelp" = "Meklējiet pēc koda vai valūtas nosaukuma vai ievadiet savu vērtību. Nospiediet Return, lai saglabātu.";
+"EmojiSkinTone_light" = "Gaišs";

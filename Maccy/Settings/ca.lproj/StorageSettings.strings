@@ -1,0 +1,12 @@
+"Title" = "Emmagatzematge";
+"Save" = "Desa:";
+"Files" = "Arxius";
+"Images" = "Imatges";
+"Text" = "Text";
+"FirstCopiedAt" = "Temps de la primera còpia";
+"NumberOfCopies" = "Nombre de còpies";
+"Size" = "Mida:";
+"SortBy" = "Ordenar per:";
+"SizeTooltip" = "Nombre d’elements que es conserven a l’historial.\nPer defecte: 500. Màxim: 10000.";
+"LastCopiedAt" = "Temps de l'última còpia";
+"CurrentSizeTooltip" = "Mida actual al disc.";

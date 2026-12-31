@@ -1,0 +1,12 @@
+"Title" = "Išsaugojimas";
+"Save" = "Išsaugoti:";
+"Files" = "Failai";
+"Images" = "Vaizdai";
+"Text" = "Tekstas";
+"Size" = "Dydis:";
+"SizeTooltip" = "Išsaugotinų istorijos elementų skaičius.\nNumatytoji reikšmė: 500. Daugiausia: 10000.";
+"CurrentSizeTooltip" = "Dabartinis dydis diske.";
+"SortBy" = "Rikiuoti pagal:";
+"LastCopiedAt" = "Paskutinės kopijos padarymo laikas";
+"FirstCopiedAt" = "Pirmosios kopijos laikas";
+"NumberOfCopies" = "Kopijų skaičius";

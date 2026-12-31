@@ -1,0 +1,6 @@
+"Title" = "Exclusiones";
+"ApplicationsTab" = "Aplicaciones";
+"IgnoredAppsDescription" = "Es posible excluir la copia desde ciertas aplicaciones.\nAún así, esta función no es a prueba de balas. Por lo que, de ser posible, se aconseja optar en su lugar por una exclusión en base a su tipo.";
+"IgnoredAllAppsExceptListed" = "Excluir todas las aplicaciones excepto las añadidas";
+"PasteboardTypesTab" = "Tipos";
+"RegexpTab" = "Expresiones regulares";

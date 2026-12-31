@@ -1,0 +1,27 @@
+"PasteWithoutFormatting" = "Lipește fără formatare";
+"LaunchAtLogin" = "Deschide la login";
+"OpenTooltip" = "Tastă globală de comandă rapidă pentru a deschide aplicația.\nO apăsare repetată a tastei principale, în timp ce taste \"modifier\" sunt menținute apăsate, va selecta următorul element din listă. Eliberare unei taste \"modifier\" va confirma selecția și va închide fereastra popup.\nImplicit: ⇧⌘C.";
+"Pin" = "Fixează:";
+"PasteAutomatically" = "Lipește automat";
+"Fuzzy" = "Aproximativă";
+"Regex" = "Expresii regulate";
+"Mixed" = "Mixt";
+"Behavior" = "Comportament:";
+"Open" = "Deschide:";
+"Exact" = "Exactă";
+"ShowPreview" = "Previzualizare:";
+"Delete" = "Șterge:";
+"Title" = "General";
+
+"QuickSearchShortcut" = "Căutare rapidă:";
+"ExternalSearchMode" = "Caută aplicații și fișiere";
+"EmojiSkinTone_dark" = "Închisă";
+"EmojiSkinTone_mediumDark" = "Mediu închisă";
+"ClipboardSearchMode" = "Potrivire în istoricul clipboardului";
+"EmojiSkinTone_standard" = "Implicită (galben)";
+"DefaultCurrency" = "Monedă implicită";
+"EmojiSkinTone" = "Nuanța pielii";
+"EmojiSkinTone_medium" = "Medie";
+"EmojiSkinTone_mediumLight" = "Mediu deschisă";
+"CurrencySearchHelp" = "Caută după codul sau numele monedei ori introdu o valoare proprie. Apasă Retur pentru a salva.";
+"EmojiSkinTone_light" = "Deschisă";

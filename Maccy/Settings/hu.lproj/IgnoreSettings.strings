@@ -1,0 +1,6 @@
+"PasteboardTypesTab" = "Vágólap típusok";
+"Title" = "Mellőzés";
+"ApplicationsTab" = "Alkalmazások";
+"IgnoredAppsDescription" = "Lehetőséged van bizonyos alkalmazásokban a másolások figyelmen kívül hagyására.\nVedd figyelembe, hogy ez nem mindennel működik, tehát jobb ha a vágólap típusokat használod.";
+"IgnoredAllAppsExceptListed" = "Az összes alkalmazás figyelmen kívül hagyása kivéve a listázottakat";
+"RegexpTab" = "Reguláris kifejezések";

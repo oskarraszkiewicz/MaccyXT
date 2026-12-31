@@ -1,0 +1,12 @@
+"Title" = "Memoria";
+"Save" = "Salva:";
+"Files" = "File";
+"Images" = "Immagini";
+"Text" = "Testo";
+"Size" = "Dimensione:";
+"SizeTooltip" = "Numero di elementi da conservare nella cronologia.\nValore predefinito: 500. Massimo: 10000.";
+"CurrentSizeTooltip" = "Dimensione attuale su disco.";
+"SortBy" = "Ordina per:";
+"LastCopiedAt" = "Tempo dell'ultima copia";
+"FirstCopiedAt" = "Tempo della prima copia";
+"NumberOfCopies" = "Numero di copie";

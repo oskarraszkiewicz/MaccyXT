@@ -1,0 +1,27 @@
+"LaunchAtLogin" = "Starta vid inloggning";
+"PasteWithoutFormatting" = "Klistra in utan formatering";
+"Title" = "Allmänt";
+"Open" = "Öppna:";
+"Delete" = "Ta bort:";
+"OpenTooltip" = "Globalt kortkommando för att öppna applikationen.\nFörval: ⇧⌘C.";
+"ShowPreview" = "Förhandsvisning:";
+"Behavior" = "Beteende:";
+"Exact" = "Exakt";
+"Fuzzy" = "Ungefärlig";
+"Mixed" = "Blandad";
+"PasteAutomatically" = "Klistra in automatiskt";
+"Pin" = "Fästa:";
+"Regex" = "Reguljära uttryck";
+
+"QuickSearchShortcut" = "Snabbsökning:";
+"ExternalSearchMode" = "Sök efter appar och filer";
+"EmojiSkinTone_dark" = "Mörk";
+"EmojiSkinTone_mediumDark" = "Medelmörk";
+"ClipboardSearchMode" = "Matchning i urklippshistoriken";
+"EmojiSkinTone_standard" = "Standard (gul)";
+"DefaultCurrency" = "Standardvaluta";
+"EmojiSkinTone" = "Hudton";
+"EmojiSkinTone_medium" = "Medium";
+"EmojiSkinTone_mediumLight" = "Medelljus";
+"CurrencySearchHelp" = "Sök efter kod eller valutanamn, eller ange ett eget värde. Tryck på Retur för att spara.";
+"EmojiSkinTone_light" = "Ljus";
